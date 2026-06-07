@@ -1,0 +1,111 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    width: 90%;
+    height: 700px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 70px 2fr;
+    margin: 100px auto;
+}
+
+.Title{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+}
+
+.mainInfo{
+    display: grid;
+    grid-template-columns: 150px 2fr;
+    grid-template-rows: minmax(600px , auto);
+    margin: 10px 0 0 0;
+    column-gap: 20px;
+}
+
+.Student{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+}
+
+.classes{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 70px 2fr;
+}
+
+.classesDay{
+    display: grid;
+    grid-template-columns: repeat(7 , 1fr);
+    column-gap: 10px;
+    text-align: center;
+    align-items: center;
+    border: 1px solid black;
+}
+
+.classesDay h1{
+    border-right: 1px solid black;
+}
+
+.classesDay h1:last-child{
+    border: none;
+}
+
+.classesMain{
+    display: grid;
+    grid-template-columns: repeat(7 , 1fr);
+    column-gap: 10px;
+}
+
+.classesMainBlock{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr 1fr 70px;
+    row-gap: 10px;
+}
+
+.InfoBlock{
+    display: grid;
+    grid-template-rows: repeat(3 , 1fr);
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    border: 1px solid black;
+}
+
+.InfoBlock:first-child{
+    margin-top: 10px;
+}
+
+.Begin{
+    font-size: 18px;
+    
+}
+
+.class{
+    font-size: 24px;
+    font-weight: bold;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    padding: 5px 0 5px 0;
+}
+
+.Break{
+    text-align: center;
+}
+
+.Weekend{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(90deg);
+    font-size: 40px;
+    font-weight: bold;
+}
